@@ -2,6 +2,11 @@
 
 A responsive workspace administration dashboard built with React, TypeScript, Vite, Tailwind CSS, React Router, Recharts, and Lucide.
 
+## Live demos
+
+- [Northstar admin dashboard](https://admin-dashboard-gamma-taupe-61.vercel.app/)
+- [Northstar landing page](https://landing-page-coral-beta-53.vercel.app/) · [Source repository](https://github.com/Allahison/landing-page)
+
 ## Run locally
 
 ```powershell
